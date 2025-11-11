@@ -1,6 +1,8 @@
 package todoapp.model;
 
-public class Task {
+import java.io.Serializable;
+
+public class Task implements Serializable {
     private String title;
     private String description;
     private String category;

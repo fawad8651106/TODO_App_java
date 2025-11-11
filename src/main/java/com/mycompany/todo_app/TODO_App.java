@@ -1,6 +1,5 @@
 package com.mycompany.todo_app;
 
-
 import todoapp.view.TodoAppUI;
 
 public class TODO_App {

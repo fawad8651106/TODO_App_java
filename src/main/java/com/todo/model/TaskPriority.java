@@ -1,4 +1,4 @@
-package com.todo.model;
+package todoapp.model;
 
 public enum TaskPriority {
     HIGH,
